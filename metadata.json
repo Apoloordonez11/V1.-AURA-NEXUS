@@ -1,0 +1,8 @@
+{
+  "description": "AURA-NEXUS: Sentient Web Interface",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "AURA-NEXUS"
+}
